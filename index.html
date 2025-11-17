@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedijske Komunikacije 1 - Kolokvij</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <table id="tablica1">
+        <tr>
+            <td>
+                <ul>
+                    <li><a href="#forma">A. FORMA</a></li>
+                    <li><a href="#tablica2">B. TABLICA</a></li>
+                    <li><a href="#paragraf">C. PARAGRAF</a></li>
+                    <li><a href="https://www.grf.unizg.hr/" target="_blank">D. GRF</a></li>
+                </ul>
+
+                <h1 id="forma">A. FORMA</h1>
+                <form id="forma-zadatak" action="#" method="POST" autocomplete="on">
+                    <fieldset id="fieldset-kolokvij">
+                        <legend>Kolokvij:</legend>
+                        <label><input type="radio" name="kolokvij" value="k1" required> K1</label>
+                        <label><input type="radio" name="kolokvij" value="k2"> K2</label>
+                        <label><input type="radio" name="kolokvij" value="k3"> K3</label>
+                    </fieldset>
+
+                    <label for="ime">Ime: </label>
+                    <input type="text" id="ime" name="ime" autofocus required>
+
+                    <label for="pin">Pin: </label>
+                    <input type="password" id="pin" name="pin" required maxlength="4">
+
+                    <label for="datum">Datum rođenja? </label>
+                    <input type="text" id="datum" name="datum_rodjenja" value="28/10/1977" placeholder="dd/mm/yyyy">
+
+                    <label for="email">E-mail: </label>
+                    <input type="email" id="email" name="email" required placeholder="example@domena.com">
+
+                    <label for="web">Web adresa: </label>
+                    <input type="url" id="web" name="web_adresa" required placeholder="http://example.com">
+
+                    <fieldset id="fieldset-gradivo">
+                        <legend>Gradivo:</legend>
+                        <label><input type="checkbox" name="gradivo" value="tablice" checked> Tablice</label>
+                        <label><input type="checkbox" name="gradivo" value="forme"> Forme</label>
+                        <label><input type="checkbox" name="gradivo" value="animacija"> Animacija</label>
+                        <label><input type="checkbox" name="gradivo" value="video"> Video</label>
+                    </fieldset>
+
+                    <label for="ocjena">Koju ocjenu očekujete? </label>
+                    <input list="ocjene" id="ocjena" name="ocjena">
+                    <datalist id="ocjene">
+                        <option value="odličan">
+                        <option value="vrlo dobar">
+                        <option value="dobar">
+                        <option value="dovoljan">
+                    </datalist>
+
+                    <label for="boja">Odaberite boju</label>
+                    <input type="color" id="boja" name="boja"> 
+
+                    <input type="reset" value="Poništi">
+                    <input type="submit" value="Prihvati">
+                </form>
+
+                <h1 id="tablica2">B. TABLICA</h1>
+                <table id="tablica2-zadatak">
+                    <tr>
+                        <td rowspan="2" colspan="2" class="zuta-celija"></td>
+                        <td rowspan="4" class="plava-celija"></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2" class="zelena-celija"></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+
+                <h1 id="paragraf">C. PARAGRAF</h1>
+                <p>
+                    Ovaj tekst je nakošen, obostrano isključen i zauzima 95% širine ćelije u kojoj se nalazi, u skladu sa zahtjevima zadatka. Demonstrira osnovno oblikovanje teksta za paragraf. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
